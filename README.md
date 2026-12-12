@@ -16,7 +16,7 @@
    .\runtime\Scripts\python.exe -m pip install PyMuPDF==1.26.7
    ```
 
-3. 在 Zotero 的「工具 → 插件」窗口中拖入项目里的 `Codex-Bilingual-PDF-1.0.1.xpi`。
+3. 在 Zotero 的「工具 → 插件」窗口中拖入项目里的 `Codex-Bilingual-PDF-1.0.2.xpi`。
 4. 右键一个已下载的 PDF 附件，选择「用 Codex 生成双语 PDF」。首次提示时输入包含 `translate.py` 和 `runtime` 的文件夹完整路径。后续使用时请保留该目录。
 
 ## 翻译范围
@@ -29,4 +29,4 @@
 - `translate.py` 提取 PDF 正文，经标准输入交给 Codex，并用 PyMuPDF 排版译页。
 - `manifest.json` 声明插件标识和兼容版本。`prefs.js` 声明翻译程序目录设置。
 
-已在 Windows 上用短文本和空白页样例验证翻译及 PDF 输出。目标版本为 Zotero 10.0.7。
+已在 Windows 上用短文本和空白页样例验证翻译及 PDF 输出。1.0.2 已在 Windows 的 Zotero 10.0.10 独立测试配置中通过加载验证。

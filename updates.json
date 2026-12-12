@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "codex-bilingual-pdf@local.invalid": {
+      "updates": [
+        {
+          "version": "1.0.2",
+          "update_link": "https://raw.githubusercontent.com/aMAoAMa/zotero-codex-bilingual/main/Codex-Bilingual-PDF-1.0.2.xpi",
+          "update_hash": "sha256:2c3f995b33cc19078b08f4d30b9e207a212be7c1279b85c3349afc3ff40e48ec",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "10.0",
+              "strict_max_version": "10.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
